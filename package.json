@@ -1,0 +1,49 @@
+{
+  "name": "quick-info-card",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A Home Assistant custom card for displaying family presence with human-friendly messages",
+  "keywords": [
+    "home-assistant",
+    "lovelace",
+    "custom-card",
+    "presence",
+    "family"
+  ],
+  "author": "BBriele",
+  "license": "MIT",
+  "main": "dist/quick-info-card.js",
+  "module": "dist/quick-info-card.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BBriele/quick-info-card"
+  },
+  "scripts": {
+    "start": "rollup -c --watch",
+    "build": "npm run lint && npm run rollup",
+    "lint": "eslint src/*.ts",
+    "rollup": "rollup -c"
+  },
+  "dependencies": {
+    "custom-card-helpers": "^1.9.0",
+    "home-assistant-js-websocket": "^9.4.0",
+    "lit": "^3.1.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.0",
+    "@rollup/plugin-babel": "^6.0.4",
+    "@rollup/plugin-commonjs": "^25.0.7",
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "@rollup/plugin-terser": "^0.4.4",
+    "@rollup/plugin-typescript": "^11.1.5",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "eslint": "^8.55.0",
+    "eslint-config-prettier": "^9.1.0",
+    "rollup": "^4.6.0",
+    "rollup-plugin-serve": "^2.0.2",
+    "tslib": "^2.6.2",
+    "typescript": "^5.3.2"
+  }
+}
